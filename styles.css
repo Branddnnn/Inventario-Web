@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #f3f4f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background-color: #111827;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    width: 100%;
+    max-width: 800px;
+}
+
+h1 {
+    color: #3b82f6;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 140px;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #1f2937;
+    color: #f3f4f6;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #374151;
+}
+
+th {
+    background-color: #1f2937;
+    color: #60a5fa;
+}
+
+.resumen {
+    background-color: #1f2937;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 5px solid #3b82f6;
+}
+
+.resumen p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.resumen span {
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+.filtrar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filtrar input {
+    flex: 1;
+}
+
+.eliminar-producto {
+    background-color: #e53935;
+}
+
+.eliminar-producto:hover {
+    background-color: #c62828;
+}
+
+.eliminar-producto img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.sumar-stock {
+    background-color: #4caf50;
+    color: black;
+}
+
+.sumar-stock:hover {
+    background-color: #388e3c;
+}
+
+.restar-stock {
+    background-color: #ff9800;
+    color: black;
+}
+
+.restar-stock:hover {
+    background-color: #f57c00;
+}
+
+.acciones {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: auto;
+}
+
+.con-stock {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.bajo-stock {
+    color: #ffeb3b;
+    font-weight: bold;
+}
+
+.sin-stock {
+    color: #f44336;
+    font-weight: bold;
+}
